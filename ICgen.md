@@ -1,5 +1,3 @@
-# ICgen
-
 ICgen is a package to generate initial conditions for NBody simulations of gaseous protoplanetary disks.  The general algorithm for creating initial conditions is:
 
  * Define a surface density profile for a gaseous disk
