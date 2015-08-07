@@ -35,7 +35,8 @@ from diskpy import global_settings
 global_settings()
 
 # Edit the 'local' changa preset
-global_settings['changa_presets']['local'] = ['charmrun', '++local', 'ChaNGa', '-D 3']
+global_settings['changa_presets']['local'] = \
+['charmrun', '++local', 'ChaNGa', '-D 3']
 
 # Change which preset is used by default
 global_settings['changa_presets']['default'] = 'local'
