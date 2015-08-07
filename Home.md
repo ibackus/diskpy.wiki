@@ -4,6 +4,16 @@
 [ICgen](https://github.com/ibackus/diskpy/wiki/ICgen)
 * [Example](https://github.com/ibackus/diskpy/wiki/ICgen#example)
 
+# Contents
+
+diskpy is a python package for generating, analyzing, and managing NBody simulations of protoplanetary disks (PPDs).  diskpy contains:
+* **ICgen**  Package for generating PPD initial conditions (ICs)
+* **utils**  Various utilities
+* **clumps**  Modules for finding, tracking, and analyzing fragments in unstable PPDs
+* **disk**  Modules for analyzing disks
+* **pdmath** PyDiskMath, general math routines
+* **pychanga** Modules for interacting with [ChaNGa](https://github.com/N-BodyShop/changa)
+
 # Installing diskpy
 
 ## 1. Dependencies
