@@ -1,8 +1,19 @@
 # ICgen
 
+ICgen is a package to generate initial conditions for NBody simulations of gaseous protoplanetary disks.  The general algorithm for creating initial conditions is:
+
+ * Define a surface density profile for a gaseous disk
+ * Define the temperature profile, star mass, gas properties...
+ * Numerically solve hydrostatic equilibrium in the vertical direction to estimate the gas density.
+ * Semi-randomly assign particle positions according to the density
+ * Estimate circular velocites for the particles using [ChaNGa](https://github.com/N-BodyShop/changa) to calculate forces.
+ * Generate a tipsy snapshot
+
 ## Example
 
-In this example we generate a set of ICs for an isothermal protoplanetary disk around a single central star.
+from diskpy/ICgen/example/IC_example.py
+
+In this example we generate a set of initial conditions (ICs) for an isothermal protoplanetary disk around a single central star.
 
 ```python
 from diskpy import ICgen
