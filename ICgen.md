@@ -1,3 +1,9 @@
+# ICgen
+
+## Example
+
+In this example we generate a set of ICs for an isothermal protoplanetary disk around a single central star.
+
 ```python
 from diskpy import ICgen
 import pynbody
@@ -89,9 +95,11 @@ to snapshot.std with a basic .param file saved to snapshot.param
 2) Otherwise we can go step by step
 ```python
 IC.maker.sigma_gen() # Generate surface density profile and CDF
-IC.maker.rho_gen() # Calculate density according to hydrodynamic equilibrium
+IC.maker.rho_gen() # Calculate density according to hydrodynamic 
+                   # equilibrium
 IC.maker.pos_gen() # Generate particle positions
-IC.maker.snapshot_gen() # Generate the final tipsy snapshot with velocities etc
+IC.maker.snapshot_gen() # Generate the final tipsy snapshot with 
+                        # velocities etc
 IC.save()
 ```
 This will run through the whole procedure and save a tipsy snapshot
