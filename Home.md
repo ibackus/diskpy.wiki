@@ -1,3 +1,8 @@
+[Home](https://github.com/ibackus/diskpy/wiki)
+* [Installing diskpy](https://github.com/ibackus/diskpy/wiki#installing-diskpy)
+[ICgen](https://github.com/ibackus/diskpy/wiki/ICgen)
+* [Example](https://github.com/ibackus/diskpy/wiki/ICgen#example)
+
 # Installing diskpy
 
 ## 1. Dependencies
