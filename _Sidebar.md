@@ -1,0 +1,1 @@
+[Installing diskpy](https://github.com/ibackus/diskpy/wiki#installing-diskpy)
