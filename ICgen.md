@@ -13,6 +13,7 @@ from [diskpy/ICgen/example/IC_example.py](https://github.com/ibackus/diskpy/blob
 
 In this example we generate a set of initial conditions (ICs) for an isothermal protoplanetary disk around a single central star.
 
+### Initialization
 ```python
 from diskpy import ICgen
 import pynbody
@@ -22,6 +23,7 @@ Initialize a blank initial conditions (IC) object:
 ```python
 IC = ICgen.IC()
 ```
+### Edit settings
 Echo the default settings to get an idea of what parameters can be changed
 ```python
 IC.settings()
@@ -47,6 +49,8 @@ The other parameters include:
 * **rin** : Dimensionless radius (multiple of disk radius) where the interior cut-off is applied.
 * **rmax** : Maximum dimensionless radius (multiple of disk radius) to evaluate surface density at.
 * **cutlength** : Dimensionless length scale of the exterior exponential cutoff (multiple of disk radius).
+
+### Generate ICs
 
 Lets generate a disk with powerlaw up to 10 AU followed by a cutoff
 And a Q of 1.0
