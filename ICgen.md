@@ -9,7 +9,7 @@ ICgen is a package to generate initial conditions for NBody simulations of gaseo
 
 ## Example
 
-from diskpy/ICgen/example/IC_example.py
+from [diskpy/ICgen/example/IC_example.py](https://github.com/ibackus/diskpy/blob/master/ICgen/example/IC_example.py)
 
 In this example we generate a set of initial conditions (ICs) for an isothermal protoplanetary disk around a single central star.
 
