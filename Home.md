@@ -25,6 +25,8 @@ Currently, the UW version of ChaNGa is required.  to properly implement sinks, t
 
 You can clone the repo using https://github.com/ibackus/diskpy.git
 
+Then make sure to add the cloned folder `diskpy` to your PYTHONPATH.
+
 ## 3. Setup diskpy
 
 ChaNGa is required by diskpy.  To allow diskpy to properly execute ChaNGa, you'll have to edit or create a preset for running ChaNGa.  This can be done in python and is pretty simple.  This only needs to be done once, the settings will be saved.
