@@ -12,15 +12,18 @@ diskpy is a python package for generating, analyzing, and managing NBody simulat
 
 ## 1. Dependencies
 
-Make sure you have the following packages installed:
+Python dependencies:
 
 * numpy
 * scipy
 * pynbody
 * matplotlib
-* [changa_uw](https://github.com/N-BodyShop/changa_uw)  
-Currently, the UW version of ChaNGa is required.  to properly implement sinks, the master branch of ChaNGa should be checked out.
 
+Other dependencies:
+
+* [changa_uw](https://github.com/N-BodyShop/changa_uw)  (Required for ICgen)
+Currently, the UW version of ChaNGa is required.  to properly implement sinks, the master branch of ChaNGa should be checked out.
+* [SKID] (https://github.com/N-BodyShop/skid) (Required for clump finding)
 ## 2. Download diskpy
 
 You can clone the repo using https://github.com/ibackus/diskpy.git
