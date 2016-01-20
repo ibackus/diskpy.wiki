@@ -6,6 +6,7 @@ diskpy is a python package for generating, analyzing, and managing NBody simulat
 * **clumps**  Modules for finding, tracking, and analyzing fragments in unstable PPDs
 * **disk**  Modules for analyzing disks
 * **pdmath** PyDiskMath, general math routines
+* **plot** Plotting routines
 * **pychanga** Modules for interacting with [ChaNGa](https://github.com/N-BodyShop/changa)
 
 # Installing diskpy
