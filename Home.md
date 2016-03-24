@@ -1,7 +1,7 @@
 # Package contents
 
 diskpy is a python package for generating, analyzing, and managing NBody simulations of protoplanetary disks (PPDs).  diskpy contains:
-* **ICgen**  Package for generating PPD initial conditions (ICs)
+* **[ICgen](https://github.com/ibackus/diskpy/wiki/ICgen)**  Package for generating PPD initial conditions (ICs)
 * **utils**  Various utilities
 * **clumps**  Modules for finding, tracking, and analyzing fragments in unstable PPDs
 * **disk**  Modules for analyzing disks
@@ -22,8 +22,8 @@ Python dependencies:
 
 Other dependencies:
 
-* [changa_uw](https://github.com/N-BodyShop/changa_uw)  (Required for ICgen)
-Currently, the UW version of ChaNGa is required.  to properly implement sinks, the master branch of ChaNGa should be checked out.
+* [ChaNGa](https://github.com/N-BodyShop/changa) or if you have access: [changa_uw](https://github.com/N-BodyShop/changa_uw) (Required for ICgen)
+If you have access, changa_uw is recommended.  If you don't have changa_uw, then sink parameters which are set in the .param file will cause ChaNGa to crash and should be commented out.
 * [SKID] (https://github.com/N-BodyShop/skid) (Required for clump finding)
 
 ## 2. Download diskpy
