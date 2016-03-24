@@ -36,7 +36,7 @@ Then make sure to add the cloned folder `diskpy` to your PYTHONPATH.
 
 ChaNGa is required by diskpy.  To allow diskpy to properly execute ChaNGa, you'll have to edit or create a preset for running ChaNGa.  This can be done in python and is pretty simple.  This only needs to be done once, the settings will be saved.
 
-ChaNGa presets are store as a 4 element list (or tuple).  These basically supply the command-line arguments which are used for executing ChaNGa and they are all strings
+ChaNGa presets are stored as a 4 element list (or tuple).  These basically supply the command-line arguments which are used for executing ChaNGa and they are all strings
 [runner, runner_arguments, ChaNGa, ChaNGa_arguments]
 * **runner** e.g., 'charmrun' or 'mpirun', etc...
 * **runner_arguments** Additional arguments used by the runner.  For no extra arguments, set to an empty string ''
