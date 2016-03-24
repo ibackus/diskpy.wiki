@@ -15,9 +15,9 @@ diskpy is a python package for generating, analyzing, and managing NBody simulat
 
 Python dependencies:
 
-* numpy
-* scipy
-* pynbody
+* numpy  
+* scipy  [version >= 0.16.0]
+* pynbody  [version >= 0.30] 
 * matplotlib
 
 Other dependencies:
