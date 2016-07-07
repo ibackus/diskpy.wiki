@@ -55,7 +55,7 @@ These are settings available to all profiles.  The are defined under `IC.setting
 
 ## Example
 
-from [diskpy/ICgen/example/IC_example.py](https://github.com/ibackus/diskpy/blob/master/ICgen/example/IC_example.py)
+From `examples/ICgen/IC_example.py`.  More examples are available in `examples/ICgen/`.
 
 In this example we generate a set of initial conditions (ICs) for an isothermal protoplanetary disk around a single central star.
 
