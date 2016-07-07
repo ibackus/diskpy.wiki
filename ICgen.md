@@ -7,6 +7,30 @@ ICgen is a package to generate initial conditions for NBody simulations of gaseo
  * Estimate circular velocites for the particles using [ChaNGa](https://github.com/N-BodyShop/changa) to calculate forces.
  * Generate a tipsy snapshot
 
+## Surface Density Profiles
+As with the [example below](#example), we will be working with an initial conditions object `IC`:
+```python
+IC = diskpy.ICgen.IC()
+```
+There are several different surface density profiles available.  The options controlling them are found in:
+```python
+IC.settings.sigma
+```
+A profile is selected by first setting `IC.settings.sigma.kind = 'profilekind'`
+### Profile Settings
+* **powerlaw**  sigma varies as `r^power` with a smooth interior and exterior cutoff applied
+  * `Rd` Disk radius (SimArray, with units of length).  Defined as the radius where the outer-edge cutoff is applied.  Approximately the most unstable disk radius
+  * `Qmin` Approximate minimum Toomre Q in the disk.  This is approximate because fully calculating Q requires having a completed disk model at hand, with density and velocity profiles calculated.
+  * `n_points` Number of radial points to use in defining the surface density profile
+  * `power` Powerlaw to use (e.g. -1)
+  * `rin` Dimensionless (float) interior cutoff radius.  Defines at what fraction of `Rd` the internal cutoff will be applied.  Note that the maximum surface density will be interior to this.
+  * `rmax` Maximum radius to estimate surface density at (as a dimensionless multiple of `Rd`)
+  * `cutlength` Length of the exterior cutoff (in units of `Rd`)
+* **mqws**  Surface density profile type used by [Mayer, Quinn, Wadsley & Stadel (2004)](http://adsabs.harvard.edu/abs/2004ApJ...609.1045M)
+  * 
+* **viscous**
+* **gaussring**
+
 ## Example
 
 from [diskpy/ICgen/example/IC_example.py](https://github.com/ibackus/diskpy/blob/master/ICgen/example/IC_example.py)
