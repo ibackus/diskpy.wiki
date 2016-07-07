@@ -27,9 +27,26 @@ A profile is selected by first setting `IC.settings.sigma.kind = 'profilekind'`
   * `rmax` Maximum radius to estimate surface density at (as a dimensionless multiple of `Rd`)
   * `cutlength` Length of the exterior cutoff (in units of `Rd`)
 * **mqws**  Surface density profile type used by [Mayer, Quinn, Wadsley & Stadel (2004)](http://adsabs.harvard.edu/abs/2004ApJ...609.1045M)
-  * 
-* **viscous**
-* **gaussring**
+  * `rin` Interior of disk
+  * `rout` Exterior of disk
+  * `rmax` None should be okay (farther point to calculate sigma to)
+  * `power` Unused (deprecated)
+  * `m_disk` Disk mass (SimArray, units of mass)
+  * `n_points` Number of radial points to use in defining the surface density profile
+  * `Qmin` Approximate minimum Toomre Q in the disk.  This is approximate because fully calculating Q requires having a completed disk model at hand, with density and velocity profiles calculated.  `Qmin` is used to estimate the temperature.
+* **viscous**  Approximates the surface density profile of a viscous disk: sigma ~ r^-gamma exp(-r^(2-gamma)), where r is a dimensionless radius and gamma is a constant less than 2.
+  * `Rd` Disk radius (SimArray, units of mass)
+  * `rin` Dimensionless (float) interior cutoff radius.  Defines at what fraction of `Rd` the internal cutoff will be applied.  Note that the maximum surface density will be interior to this.
+  * `rmax` Maximum disk radius (in units of `Rd`) to calculate sigma to.
+  * `power` Unused (deprecated)
+  * `m_disk` Disk mass (SimArray, units of mass)
+  * `n_points` Number of radial points to use in defining the surface density profile
+  * `gamma` See definition of viscous profile above
+* **gaussring**  Gaussian surface density (a thin ring), sigma ~ exp(-(R-Rd^2)/2a^2)
+  * `Rd` Center of the gaussian profile (SimArray, units of length)
+  * `ringwidth` Width of the ring (`a` in the definition above) (SimArray, units of length)
+  * `m_disk` Disk mass (SimArray, units of mass)
+  * `n_points` Number of radial points to calculate at
 
 ## Example
 
