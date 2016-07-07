@@ -48,6 +48,11 @@ A profile is selected by first setting `IC.settings.sigma.kind = 'profilekind'`
   * `m_disk` Disk mass (SimArray, units of mass)
   * `n_points` Number of radial points to calculate at
 
+#### General profile settings
+These are settings available to all profiles.  The are defined under `IC.settings.sigma`
+* `innercut` If set, defines an inner radius to apply a step-function interior cutoff to any profile (should be a SimArray, units of length).  By default `innercut=None` and no interior cutoff is done.
+* `outercut`  Same as `innercut`, but for applying an exterior step-function cutoff
+
 ## Example
 
 from [diskpy/ICgen/example/IC_example.py](https://github.com/ibackus/diskpy/blob/master/ICgen/example/IC_example.py)
