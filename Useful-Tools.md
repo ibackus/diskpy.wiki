@@ -9,7 +9,7 @@ Module `diskpy.utils` containing utilities used by all of diskpy.
 
 ## disk
 Module `diskpy.disk`, containing functions useful for analyzing and dealing with protoplanetary disks
-###  Radial profiles
+####  Radial profiles
 * `height`: Disk height
 * `kappa`: Disk epicyclic frequency
 * `sigma`: Surface density
