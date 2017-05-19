@@ -2,10 +2,10 @@ Highlights of useful tools/features in diskpy.  Refer to the docstrings of the f
 
 ## utils
 Module `diskpy.utils` containing utilities used by all of diskpy.
-* `configparser(...)`: Reads tipsy .param files and ChaNGa .director files and returns them as a `dict`.  Use in conjunction with `utils.configsave(...)`.
-* `configsave(...)`: Save a tipsy .param file or ChaNGa .director file
-* `logparser(...)`: parse a ChaNGa log file and return a dict of the runtime parameters used.
-* `deepreload(...)`: Can be useful for reloading sub-packages during development.  If using IPython, you should use `%load_ext autoreload`, `%autoreload 2` instead.
+* `configparser`: Reads tipsy .param files and ChaNGa .director files and returns them as a `dict`.  Use in conjunction with `utils.configsave`.
+* `configsave`: Save a tipsy .param file or ChaNGa .director file
+* `logparser`: parse a ChaNGa log file and return a dict of the runtime parameters used.
+* `deepreload`: Can be useful for reloading sub-packages during development.  If using IPython, you should use `%load_ext autoreload`, `%autoreload 2` instead.
 
 ## disk
 Module `diskpy.disk`, containing functions useful for analyzing and dealing with protoplanetary disks
