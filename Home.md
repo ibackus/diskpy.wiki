@@ -9,6 +9,8 @@ diskpy is a python package for generating, analyzing, and managing NBody simulat
 * **plot** Plotting routines
 * **pychanga** Modules for interacting with [ChaNGa](https://github.com/N-BodyShop/changa)
 
+### Check out the [useful tools](https://github.com/ibackus/diskpy/wiki/Useful-Tools)
+
 # Installing diskpy
 
 ## 1. Dependencies
