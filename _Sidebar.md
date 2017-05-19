@@ -1,6 +1,7 @@
 * [Home](https://github.com/ibackus/diskpy/wiki)
     * [Package contents](https://github.com/ibackus/diskpy/wiki#contents)
     * [Installing diskpy](https://github.com/ibackus/diskpy/wiki#installing-diskpy)
+* [Useful Tools](https://github.com/ibackus/diskpy/wiki/Useful-Tools)
 * [ICgen](https://github.com/ibackus/diskpy/wiki/ICgen)
     * [Example](https://github.com/ibackus/diskpy/wiki/ICgen#example)
 * [Automatic Documentation](http://ibackus.github.io/diskpy/)
