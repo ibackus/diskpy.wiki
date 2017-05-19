@@ -7,6 +7,15 @@ Module `diskpy.utils` containing utilities used by all of diskpy.
 * `utils.logparser(...)`: parse a ChaNGa log file and return a dict of the runtime parameters used.
 * `utils.deepreload(...)`: Can be useful for reloading sub-packages during development.  If using IPython, you should use `%load_ext autoreload`, `%autoreload 2` instead.
 
+## disk
+Module `diskpy.disk`, containing functions useful for analyzing and dealing with protoplanetary disks
+###  Radial profiles
+* `height`: Disk height
+* `kappa`: Disk epicyclic frequency
+* `sigma`: Surface density
+* `Q`: Toomre Q
+* `Qeff`: Effective Toomre Q for 3D disks ([Backus & Quinn 2016](http://adsabs.harvard.edu/abs/2016MNRAS.463.2480B)).
+
 ## ICgen
 Module `diskpy.ICgen` for generating ICs for protoplanetary disks.
 * `ICgen.IC`: The class for generating initial conditions for protoplanetary disks.  Initialize with `IC = diskpy.ICgen.IC()`
