@@ -11,6 +11,20 @@ diskpy is a python package for generating, analyzing, and managing NBody simulat
 
 ### Check out the [useful tools](https://github.com/ibackus/diskpy/wiki/Useful-Tools)
 
+
+# Getting Started
+Before using diskpy, there are probably a few things worth knowing.
+
+### Pynbody
+First, diskpy depends heavily on [pynbody](https://github.com/pynbody/pynbody).  Users should familiarize themselves with pynbody, in particular, users should be comfortable with `SimSnaps` and `SimArrays`.  In particular, [this is worth reading](https://pynbody.github.io/pynbody/tutorials/data_access.html)
+
+`SimSnaps` are simulation snapshot objects that handle all the information and arrays for simulation snapshots used with ChaNGa.
+
+`SimArrays` are very useful wrappers around numpy ndarrays which allow units.  Units are incredibly useful checks to verify that your algebra and basic coding are correct AND units conversion is very frequently messed up or accidentally omitted.  For this reason, I try whenever possible to use `SimArrays`.  While they can be a little more clunky than normal arrays, this has saved me endless headaches.
+
+### ChaNGa
+All the simulations, snapshots, and some of the analysis are built around/for [ChaNGa](https://github.com/N-BodyShop/changa).  If the user has access to the [ChaNGa UW Branch](https://github.com/N-BodyShop/changa) they should use that. 
+
 # Installing diskpy
 
 ## 1. Dependencies
@@ -19,7 +33,7 @@ Python dependencies:
 
 * [numpy](http://www.numpy.org/)
 * [scipy](https://www.scipy.org/)  [version >= 0.16.0]
-* [pynbody](https://github.com/pynbody/pynbody)  [version >= 0.42] 
+* [pynbody](https://github.com/pynbody/pynbody)  [version >= 0.40] 
 * [matplotlib](https://matplotlib.org/)
 
 Other dependencies:
