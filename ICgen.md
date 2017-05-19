@@ -10,17 +10,23 @@ ICgen is a package to generate initial conditions for NBody simulations of gaseo
 
 ## Notes
 
-To use ICgen, you must have properly configured the [diskpy ChaNGa presets](https://github.com/ibackus/diskpy/wiki#3-setup-diskpy).
-
-There are a lot of settings. You can view settings (with description) in 2 ways:
-```python
-import diskpy
-# Call directly
-diskpy.ICgen.ICgen_settings.default_settings()
-# Or call from an IC instance
-IC = diskpy.ICgen.IC()
-IC.settings.print_defaults()
-```
+* To use ICgen, you must have properly configured the [diskpy ChaNGa presets](https://github.com/ibackus/diskpy/wiki#3-setup-diskpy).
+* There are a lot of settings. You can view settings (with description) in 2 ways:
+  ```python
+  import diskpy
+  # Call directly
+  diskpy.ICgen.ICgen_settings.default_settings()
+  # Or call from an IC instance
+  IC = diskpy.ICgen.IC()
+  IC.settings.print_defaults()
+  ```
+* Settings for quantities with physical dimensions use pynbody SimArrays.  See [pynbody tutorial](https://pynbody.github.io/pynbody/tutorials/data_access.html#keeping-on-top-of-units) for more info.  For an example:
+  ```python
+  import pynbody
+  SimArray = pynbody.array.SimArray
+  # Have some radius equal to 3 AU
+  R = SimArray(3.0, 'au')
+  ```
 
 ## Example
 
