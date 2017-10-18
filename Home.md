@@ -31,6 +31,7 @@ All the simulations, snapshots, and some of the analysis are built around/for [C
 
 Python dependencies:
 
+* Python 2.x (preferably 2.7).  Sorry, this is only a python 2 package!
 * [numpy](http://www.numpy.org/)
 * [scipy](https://www.scipy.org/)  [version >= 0.16.0]
 * [pynbody](https://github.com/pynbody/pynbody)  [version >= 0.40] 
