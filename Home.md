@@ -84,3 +84,11 @@ If needed, the default settings can be restored:
 global_settings.restore_defaults()
 global_settings.save()
 ```
+
+ICgen uses ChaNGa to calculate particle velocities.  To make this calculation faster, you can have it use a smaller subset of particles by setting:
+```python
+# Use 10^5 particles (minimum reasonable number here.  10^6 is better)
+diskpy.global_settings['misc']['max_particles'] = int(1e5)
+# To make the change persist:
+diskpy.global_settings.save()
+```
