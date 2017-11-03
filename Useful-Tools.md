@@ -52,7 +52,7 @@ Settings used by diskpy
 
 ## Automatically derived arrays
 
-`pynbody` defines an interface to allow users to define automatically derived arrays for SimSnaps (see [pynbody automatically derived arrays](https://pynbody.github.io/pynbody/reference/derived.html)).  `diskpy` defines a number of automatically derived arrays, useful for PPDs and dusty-gas.  They are described below.
+`pynbody` defines an interface to allow users to define automatically derived arrays for SimSnaps (see [pynbody automatically derived arrays](https://pynbody.github.io/pynbody/reference/derived.html)).  `diskpy` defines a number of automatically derived arrays, useful for PPDs and dusty-gas.  They are described below.  These arrays are defined in `diskpy/utils/_derivedarrays.py`.  If you add a new array this wiki entry can be updated with the script `generate_wiki_stuff.py` in the wiki repo.
 
 [//]: # (automatically derived arrays)
 **abs_dust_rho_dot**: abs(rho * dustFracDot)
