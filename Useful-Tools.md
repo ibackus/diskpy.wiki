@@ -112,6 +112,12 @@ with units inferred from the runtime parameters.
 **u_dustFracDot**: Returns the auxilliary array of the same name (excluding the 'u_' prefix)
 with units inferred from the runtime parameters.
 
+**u_dustGrainSize**: Returns the dust grain size with units for onefluid dust.
+If grain growth is not on, i.e. if there is not a variable dust size,
+the dust size is found in the snapshot param
+If grain growth is turned on, i.e. if there is a variable grain size,
+the 'dustGrainSize' is returned with proper units.
+
 **u_dustVel**: Returns the auxilliary array of the same name (excluding the 'u_' prefix)
 with units inferred from the runtime parameters.
 
