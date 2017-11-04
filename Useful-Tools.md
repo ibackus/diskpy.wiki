@@ -98,6 +98,8 @@ total star mass is used.
 
 **roche_rho_fac**: Gas density divided by roche density
 
+**s**: An alias for u_dustGrainSize
+
 **scaleheight**: |z|/r (in cylindrical coords)
 
 **stokes**: Dust stokes parameter, defined as the dust stopping time times the
